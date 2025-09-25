@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="Rest-Template-order" />
+        <module name="Rest_Gateway" />
+        <module name="Rest_server" />
+        <module name="Rest-Template-product" />
+        <module name="Rest-Template-user" />
+      </profile>
+    </annotationProcessing>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="Rest-Template-order" options="-parameters" />
+      <module name="Rest-Template-product" options="-parameters" />
+      <module name="Rest-Template-user" options="-parameters" />
+      <module name="Rest_Gateway" options="-parameters" />
+      <module name="Rest_server" options="-parameters" />
+    </option>
+  </component>
+</project>
